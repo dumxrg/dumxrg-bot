@@ -1,0 +1,12 @@
+{
+  "en": {
+    "connectedSuccessfully": "Connected successfully!",
+    "insertYourNumber": "Insert your number:\n",
+    "yourJidIs": "Your JID is:"
+  },
+  "es": {
+    "connectedSuccessfully": "Conexión exitosa!",
+    "insertYourNumber": "Inserte su número:\n",
+    "yourJidIs": "Tu JID es:"
+  }
+}
